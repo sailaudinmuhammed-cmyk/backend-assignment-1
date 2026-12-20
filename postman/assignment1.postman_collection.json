@@ -1,0 +1,151 @@
+{
+  "info": {
+    "name": "Assignment 1 - Products API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "id",
+      "value": "36a78b04-60ed-48d2-9ce4-e25260108ac4"
+    }
+  ],
+  "item": [
+    {
+      "name": "API info",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/",
+        "header": []
+      }
+    },
+    {
+      "name": "List products",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products?category=electronics",
+        "header": []
+      }
+    },
+    {
+      "name": "Get one",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products/{{id}}",
+        "header": []
+      }
+    },
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/products",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Mouse\",\"category\":\"electronics\",\"price\":8000,\"inStock\":true}"
+        }
+      }
+    },
+    {
+      "name": "Replace",
+      "request": {
+        "method": "PUT",
+        "url": "{{baseUrl}}/api/products/{{id}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"Mouse\",\"category\":\"electronics\",\"price\":8000,\"inStock\":true}"
+        }
+      }
+    },
+    {
+      "name": "Update",
+      "request": {
+        "method": "PATCH",
+        "url": "{{baseUrl}}/api/products/{{id}}",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"price\":7500}"
+        }
+      }
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/products/{{id}}",
+        "header": []
+      }
+    },
+    {
+      "name": "Error: invalid JSON",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/products",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":"
+        }
+      }
+    },
+    {
+      "name": "Error: validation",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/products",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"price\":-1}"
+        }
+      }
+    },
+    {
+      "name": "Error: not found",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products/unknown-id",
+        "header": []
+      }
+    },
+    {
+      "name": "Error: method not allowed",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/products",
+        "header": []
+      }
+    }
+  ]
+}

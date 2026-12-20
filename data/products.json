@@ -1,0 +1,47 @@
+[
+  {
+    "id": "36a78b04-60ed-48d2-9ce4-e25260108ac4",
+    "name": "Laptop",
+    "category": "electronics",
+    "price": 450000,
+    "inStock": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "62ac7ac2-a103-4fed-b89e-19d2f0888584",
+    "name": "Headphones",
+    "category": "electronics",
+    "price": 25000,
+    "inStock": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "ea4e62c5-fc3f-404a-8863-dce517350162",
+    "name": "Desk",
+    "category": "furniture",
+    "price": 60000,
+    "inStock": false,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "9dbbb746-319c-4821-97f5-7e0ba7428083",
+    "name": "Chair",
+    "category": "furniture",
+    "price": 35000,
+    "inStock": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  },
+  {
+    "id": "b1a31522-0a67-4a16-8d49-3f9de03b2397",
+    "name": "Notebook",
+    "category": "stationery",
+    "price": 700,
+    "inStock": true,
+    "createdAt": "2026-12-25T10:00:00.000Z",
+    "updatedAt": "2026-12-25T10:00:00.000Z"
+  }
+]
