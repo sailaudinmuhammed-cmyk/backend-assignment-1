@@ -24,7 +24,3 @@ Requires Node.js 22 or newer.
 | `PUT /api/products/:id` | `curl -X PUT http://localhost:3000/api/products/ID -H "Content-Type: application/json" -d '{"name":"Mouse","category":"electronics","price":8000,"inStock":true}'` |
 | `PATCH /api/products/:id` | `curl -X PATCH http://localhost:3000/api/products/ID -H "Content-Type: application/json" -d '{"price":7500}'` |
 | `DELETE /api/products/:id` | `curl -X DELETE http://localhost:3000/api/products/ID` |
-
-## AI usage statement
-
-I used Claude (Anthropic) to generate the source code, sample data, Postman collection and README.
